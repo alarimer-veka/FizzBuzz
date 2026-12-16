@@ -7,10 +7,10 @@ public sealed class EvaluatorTests
     public void NumberNeitherDivisibleByThreeNorFive_ReturnsOriginalNumber()
     {
         // arrange
-        var evaluator = new FizzBuzz.Core.Evaluator();
+        
 
         // act
-        var result = evaluator.Evaluate(1);
+        var result = FizzBuzz.Core.Evaluator.Evaluate(1);
 
         // assert
         Assert.AreEqual("1", result);
