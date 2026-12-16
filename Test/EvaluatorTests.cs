@@ -7,7 +7,7 @@ public sealed class EvaluatorTests
     public void NumberNeitherDivisibleByThreeNorFive_ReturnsOriginalNumber()
     {
         // arrange
-        var evaluator = new Evaluator();
+        var evaluator = new FizzBuzz.Core.Evaluator();
 
         // act
         var result = evaluator.Evaluate(1);
