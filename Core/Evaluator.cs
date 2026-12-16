@@ -4,18 +4,18 @@ public class Evaluator
 {
     public static string Evaluate(int number)
     {
-        if (number % 3 == 0 && number % 5 == 0)
-        {
-            return "FizzBuzz";
-        }
+        string response = string.Empty;
+
         if (number % 3 == 0)
         {
-            return "Fizz";
+            response = "Fizz";
         }
+
         if (number % 5 == 0)
         {
-            return "Buzz";
+            response += "Buzz";
         }
-        return number.ToString();
+
+        return response == string.Empty ? number.ToString() : response;
     }
 }
