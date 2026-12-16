@@ -1,6 +1,5 @@
-﻿namespace Core;
+﻿namespace FizzBuzz.Core;
 
-public class Class1
+public class Evaluator
 {
-
 }
